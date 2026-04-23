@@ -1,0 +1,74 @@
+
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth; /* Isse menu click karne par smooth scroll hoga */
+}
+
+body {
+  background-color: #121212;
+  color: white;
+  line-height: 1.6;
+}
+
+/* Scrollbar Styling (Optional) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #121212;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00d1b2;
+  border-radius: 10px;
+}
+/* Media Query for Mobile and Tablets */
+@media (max-width: 768px) {
+  /* Header adjustments */
+  header {
+    padding: 15px 20px !important;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navLinks {
+    gap: 10px !important;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* Text adjustments */
+  h1 {
+    font-size: 2rem !important;
+  }
+
+  h2 {
+    font-size: 1.8rem !important;
+  }
+
+  /* Section Padding */
+  section {
+    padding: 50px 15px !important;
+  }
+
+  /* Stats and Grids */
+  .stats, .grid, .container {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px !important;
+  }
+
+  /* Fixing Card Widths */
+  div[style*="width: 300px"] {
+    width: 100% !important;
+    max-width: 350px;
+  }
+}
